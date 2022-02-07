@@ -41,18 +41,21 @@ Create posts
 As a logged in user, I want to be able to post new posts.
 When I'm on the /new-post page:
 I can submit a new post.
-So that I can share my thoughts and memes with my friends.
+So that I can share my artwork to the userbase.
+I would like to be able to select my genre.
+I would like to add a description of my artwork.
+
 Viewing Posts
 As a logged in or logged out user, I want to be able to view a selection of the most recent posts.
 
 ### When I'm on the /posts page:
 I can view the ten most recently posted posts.
-So that I can read and interact with the thoughts and memes of my friends.
+So that I can read and interact with the thoughts and artwork of other users.
 As a logged in or logged out user, I want to be able to view a specific post and its associated comments and likes.
 
 ### When I'm on the /posts/:id page:
 I can view the content of the Post, as well as the associated comments and likes.
-So that I can read and interact with the thoughts of my friends, and add my own thoughts in the comments.
+So that I can read and interact with the thoughts of other users, and add my own thoughts in the comments.
 
 ## Updating Posts
 As a logged in user, I want to be able to edit my posts by clicking an Edit button associated with the post anywhere that post appears.
