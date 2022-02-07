@@ -1,13 +1,22 @@
-## Welcome to the goodreads-clone wiki!
+## Welcome to the Medium-clone wiki!
 
-# Goodmovies
+Medium
 
-* Movies
-* Movie Rack
-* Reviews
-* Watch Status (will watch, have watched, etc.)
-* Bonus: Search across multiple models
-* * User table
-* * Movie table
-* * Genre table
-* Bonus: Tags
+* Posts
+* * Title
+* * Author
+* * Caption
+* * Art Medium
+* * Image
+* * Likes
+* * Comments
+* * * Likes on comments
+
+* Commenting on posts
+* * Edit
+* * Delete (for owner/admin)
+
+* Follows and feed
+* Likes
+* Bonus: Topics/categories
+* Bonus: Bookmarks
