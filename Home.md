@@ -5,7 +5,7 @@
 * Posts
   * Title
   * Author
-  * Caption
+  * Description
   * Art Medium
   * Image
   * Likes
