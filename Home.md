@@ -1,20 +1,20 @@
 ## Welcome to the Medium-clone wiki!
 
-Medium
+# Medium
 
 * Posts
-* * Title
-* * Author
-* * Caption
-* * Art Medium
-* * Image
-* * Likes
-* * Comments
-* * * Likes on comments
+  * Title
+  * Author
+  * Caption
+  * Art Medium
+  * Image
+  * Likes
+  * Comments
+    * Likes on comments
 
 * Commenting on posts
-* * Edit
-* * Delete (for owner/admin)
+  * Edit
+  * Delete (for owner/admin)
 
 * Follows and feed
 * Likes
