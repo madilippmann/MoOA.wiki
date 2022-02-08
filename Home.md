@@ -4,6 +4,7 @@
 
 * Posts
   * Title
+  * Genre
   * Author
   * Description
   * Art Medium
