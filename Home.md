@@ -1,6 +1,6 @@
 ## Welcome to the Medium-clone wiki!
 
-# Medium
+# MoOA
 This example will be based on [Medium](https://medium.com/)
 
 MoOA is an online collective for artists in which they can share their original artworks and other users
