@@ -1,4 +1,4 @@
-## Welcome to the Medium-clone wiki!
+## Welcome to the MoOA Wiki!
 
 # MoOA
 This example will be based on [Medium](https://medium.com/)
