@@ -38,19 +38,18 @@ So that I can easily log out to keep my information secure.
 
 ## Posts
 Create posts
-As a logged in user, I want to be able to post new posts.
+As a logged in user, I want to be able to create new posts.
 When I'm on the /new-post page:
 I can submit a new post.
 So that I can share my artwork to the userbase.
-I would like to be able to select my genre.
 I would like to add a description of my artwork.
 
 Viewing Posts
 As a logged in or logged out user, I want to be able to view a selection of the most recent posts.
 
-### When I'm on the /posts page:
-I can view the ten most recently posted posts.
-So that I can read and interact with the thoughts and artwork of other users.
+### When I'm on the /home page:
+I can view the 20 most recently posted posts.
+So that I can view new artwork as it is uploaded.
 As a logged in or logged out user, I want to be able to view a specific post and its associated comments and likes.
 
 ### When I'm on the /posts/:id page:
@@ -60,11 +59,11 @@ So that I can read and interact with the thoughts of other users, and add my own
 ## Updating Posts
 As a logged in user, I want to be able to edit my posts by clicking an Edit button associated with the post anywhere that post appears.
 When I'm on the /posts, /posts/:id, or /users/:id/posts pages:
-I can click "Edit" to make permanent changes to posts I have posted.
+I can click "Edit" to make permanent changes to the posts I have created.
 So that I can fix any errors I make in my posts.
 
 ## Deleting Posts
 As a logged in user, I want to be able to delete my posts by clicking a Delete button associated with the post anywhere that post appears.
 When I'm on the /posts, /posts/:id, or /users/:id/posts pages:
 I can click "Delete" to permanently delete a post I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+So that when I realize I shouldn't have publicly shared something, I can easily remove it.
