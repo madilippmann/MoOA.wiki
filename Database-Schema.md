@@ -1,4 +1,4 @@
-USERS
+## Users
 
 | column name    	| data type    	| details               	|
 |----------------	|--------------	|-----------------------	|
@@ -10,7 +10,7 @@ USERS
 | email          	| varchar(255) 	| not null, unique      	|
 
 
-POSTS
+## Posts
 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
@@ -21,7 +21,7 @@ POSTS
 | description 	| text      	|                       	|
 
 
-FOLLOWERS
+## Followers
 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
@@ -30,7 +30,7 @@ FOLLOWERS
 | follower_id 	| integer   	| not null, foreign key 	|
 
 
-COMMENTS
+## Comments
 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
@@ -40,7 +40,7 @@ COMMENTS
 | comment     	| text      	| not null              	|
 
 
-LIKES
+## Likes
 
 | column name 	| data type 	| details               	|
 |-------------	|-----------	|-----------------------	|
