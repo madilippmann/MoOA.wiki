@@ -1,4 +1,4 @@
-[users](https://github.com/appacademy-starters/express-project-planning-example/wiki/Database-Schema#users)
+## users
 
 | column name    	| data type    	| details               	|
 |----------------	|--------------	|-----------------------	|
