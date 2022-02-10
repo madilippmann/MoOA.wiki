@@ -38,5 +38,5 @@
 # 6. BONUS: Saved posts
 
 * Users can save favorite posts with a bookmark and view bookmarked works under the bookmarks tab.
-
+* Users can add genre and medium categories to posts.
 
