@@ -1,6 +1,5 @@
 ## users
 
-| column name    	| data type    	| details               	|
 |----------------	|--------------	|-----------------------	|
 | id             	| integer      	| not null, primary key 	|
 | username       	| varchar(50)  	| not null, unique      	|
@@ -8,17 +7,21 @@
 | firstName      	| varchar(50)  	|                       	|
 | lastName       	| varchar(50)  	|                       	|
 | email          	| varchar(255) 	| not null, unique      	|
+| created_at     	| datetime     	| not null              	|
+| updated_at     	| datetime     	| not null              	|
 
 
 ## posts
 
-| column name 	| data type 	| details               	|
-|-------------	|-----------	|-----------------------	|
-| id          	| integer   	| not null, primary key 	|
-| user_id     	| integer   	| not null, foreign key 	|
-| content     	| blob      	| not null              	|
+| column name 	| data type    	| details               	|
+|-------------	|--------------	|-----------------------	|
+| id          	| integer      	| not null, primary key 	|
+| user_id     	| integer      	| not null, foreign key 	|
+| content     	| blob         	| not null              	|
 | title       	| varchar(150) 	| not null              	|
-| description 	| text      	|                       	|
+| description 	| text         	|                       	|
+| created_at  	| datetime     	| not null              	|
+| updated_at  	| datetime     	| not null              	|
 
 
 ## followers
@@ -38,6 +41,8 @@
 | post_id     	| integer   	| not null, foreign key 	|
 | user_id     	| integer   	| not null, foreign key 	|
 | comment     	| text      	| not null              	|
+| created_at  	| datetime  	| not null              	|
+| updated_at  	| datetime  	| not null              	|
 
 
 ## likes
