@@ -6,6 +6,7 @@
 *  Logged out users are directed to a page displaying the homefeed.
 *  Users can upload and edit a profile picture.
 *  Users can update their login credentials. 
+*  Users will have a profile page that will display all of their posts.
 
 # 2. Posts
 
