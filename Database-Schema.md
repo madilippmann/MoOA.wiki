@@ -18,7 +18,7 @@
 |-------------	|--------------	|-----------------------	|
 | id          	| integer      	| not null, primary key 	|
 | user_id     	| integer      	| not null, foreign key 	|
-| content     	| varchar(255)  | not null, href path          	|
+| path     	| varchar(255)  | not null          	        |
 | title       	| varchar(150) 	| not null              	|
 | description 	| text         	|                       	|
 | created_at  	| datetime     	| not null              	|
