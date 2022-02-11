@@ -1,4 +1,3 @@
-DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT 
 
 ## /login
 Log in page
@@ -17,7 +16,7 @@ This page displays a signup form.
 
 ## /
 
-This page displays the post feed of the most recent 16-25 posts.
+This page displays the post feed of the most recent 16-25 posts. Both registered and unregistered users can access individual posts by clicking on a post displayed in the feed.
 
 * GET /
 
@@ -58,7 +57,8 @@ This form is submitted by clicking the delete button on the post's page.
 * POST /posts/:id/delete
 
 
-_**BONUS**_
+##_**BONUS**_
+
 
 ## /:username/edit
 
