@@ -34,8 +34,7 @@ _**As a logged in user, I want to log out via an easy to find log out button on 
     * I can log out of my account and be redirected to a page displaying recent posts.
         * So that I can easily log out to keep my information secure.
 
-## Posts
-Create posts
+## Creating Posts
 _**As a logged in user, I want to be able to create new posts.**_
 
 * When I'm on the /posts/create page:
@@ -84,11 +83,11 @@ _**As a logged in user, I want to be able to comment on a post by entering text 
 
 * When I'm on the /comments/:id page:
     * I can edit my comment.
-        So that I can change an existing comment.
+        * So that I can change an existing comment.
 
 * When I'm on the /comments/:id page:
     * I can hit a "Delete" button to remove my comment altogether.
-        So that I can remove comments that I no longer want to have visible.
+        * So that I can remove comments that I no longer want to have visible.
 
 ## Following 
 _**As a logged in user, I want to be able to follow another user**_
