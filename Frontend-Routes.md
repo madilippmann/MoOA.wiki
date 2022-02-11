@@ -28,11 +28,11 @@ This page would would display a user's profile gallery page
 * GET /:username
 
 
-## /posts 
+## /posts/create 
 
 This page is a form for the logged in user to create a new post. 
 
-* GET /posts 
+* GET /posts/create 
 * POST /posts
 
 
