@@ -74,7 +74,7 @@ _**As a logged in user, I want to be able to delete my posts by clicking a Delet
 _**As a logged in user, I want to be able to like other usesrs posts by clicking a Like button associated with the post on the post's page.**_
 
 * When I'm on the /users/:id/posts pages:
-    * I can click "Like".
+    * I can click "Like" to like a post.
         * So that a user can be notified that I like their post.
 
 ## Commenting on Posts
@@ -83,3 +83,10 @@ _**As a logged in user, I want to be able to comment on a post by entering text 
 * When I'm on the /users/:id/posts pages:
     * I can click "Submit" to post a comment that I have made on to a user's post
         * So that I can engage in a discussion about the particular post.
+
+## Following 
+_**As a logged in user, I want to be able to follow another user**_
+
+* When I'm on the /users/:id/posts and /username pages:
+    * I can click "Follow" in order to follow that user.
+        * So that I can follow my favorite artists.
