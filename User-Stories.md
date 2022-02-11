@@ -1,5 +1,3 @@
-1.# Users
-
 ## Sign Up
 
 _**As an unregistered user, I want to be able to sign up for the website via a sign-up form.**_
@@ -40,16 +38,16 @@ _**As a logged in user, I want to log out via an easy to find log out button on 
 Create posts
 _**As a logged in user, I want to be able to create new posts.**_
 
-* When I'm on the /new-post page:
+* When I'm on the /posts/create page:
     * I can submit a new post containing an image of my art, the title of the work, and a description of the work.
-        * So that I can share my artwork to the userbase.
+        * So that I can share my artwork to the user base.
 
 ## Viewing Posts
 _**As a logged in or logged out user, I want to be able to view a selection of the most recent posts.**_
 
-* When I'm on the /home page:
+* When I'm on the / page:
     * I can view the 20 most recently posted posts.
-        * So that I can view new artwork as it is uploaded.
+        * So that I can view new artwork.
 
 _**As a logged in or logged out user, I want to be able to view a specific post and its associated comments and likes.**_
 
@@ -59,34 +57,34 @@ _**As a logged in or logged out user, I want to be able to view a specific post 
 
 ## Updating Posts
 _**As a logged in user, I want to be able to edit my posts by clicking an Edit button associated with the post on the post's page.**_
-* When I'm on /users/:id/posts pages:
-    * I can click "Edit" to make permanent changes to the posts I have created.
+* When I'm on /posts/:id/edit page:
+    * I can make changes to the posts I have created through a form prefilled with the post's current data.
         * So that I can fix any errors I make in my posts.
 
 ## Deleting Posts
 _**As a logged in user, I want to be able to delete my posts by clicking a Delete button associated with the post on the post's page.**_
 
-* When I'm on the /users/:id/posts pages:
+* When I'm on the /posts/:id page of a post that I created:
     * I can click "Delete" to permanently delete a post I have posted.
         * So that when I realize I shouldn't have publicly shared something, I can easily remove it.
 
 ## Liking posts
-_**As a logged in user, I want to be able to like other usesrs posts by clicking a Like button associated with the post on the post's page.**_
+_**As a logged in user, I want to be able to like other users posts by clicking a Like button associated with the post on the post's page.**_
 
-* When I'm on the /users/:id/posts pages:
+* When I'm on the /posts/:id pages:
     * I can click "Like" to like a post.
         * So that a user can be notified that I like their post.
 
 ## Commenting on Posts
 _**As a logged in user, I want to be able to comment on a post by entering text and submitting it on a particular post**_
 
-* When I'm on the /users/:id/posts pages:
+* When I'm on the /posts/:id pages:
     * I can click "Submit" to post a comment that I have made on to a user's post
         * So that I can engage in a discussion about the particular post.
 
 ## Following 
 _**As a logged in user, I want to be able to follow another user**_
 
-* When I'm on the /users/:id/posts and /username pages:
+* When I'm on the /:username and /posts/:id pages:
     * I can click "Follow" in order to follow that user.
         * So that I can follow my favorite artists.
