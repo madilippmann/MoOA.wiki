@@ -32,16 +32,16 @@ This page would would display a user's profile gallery page
 
 This page is a form for the logged in user to create a new post. 
 
-* GET /posts (displays form to create new post)
-* POST /posts (submit to create new post)
+* GET /posts 
+* POST /posts
 
 
 ## /posts/:id
 
 This page displays a specific post. If that specific post belongs to the logged in user, there will be an edit post button and a delete post button. Logged in users can like and comment on this page. 
 
-* GET /posts/:postId (display's post's page)
-* POST /posts/:postId (editing post)
+* GET /posts/:postId 
+* POST /posts/:postId
 
 ## /posts/:id/edit
 
