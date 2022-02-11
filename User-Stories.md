@@ -78,9 +78,17 @@ _**As a logged in user, I want to be able to like other users posts by clicking 
 ## Commenting on Posts
 _**As a logged in user, I want to be able to comment on a post by entering text and submitting it on a particular post**_
 
-* When I'm on the /posts/:id pages:
+* When I'm on the /posts/:id page:
     * I can click "Submit" to post a comment that I have made on to a user's post
         * So that I can engage in a discussion about the particular post.
+
+* When I'm on the /comments/:id page:
+    * I can edit my comment.
+        So that I can change an existing comment.
+
+* When I'm on the /comments/:id page:
+    * I can hit a "Delete" button to remove my comment altogether.
+        So that I can remove comments that I no longer want to have visible.
 
 ## Following 
 _**As a logged in user, I want to be able to follow another user**_
