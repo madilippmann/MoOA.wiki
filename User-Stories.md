@@ -69,3 +69,17 @@ _**As a logged in user, I want to be able to delete my posts by clicking a Delet
 * When I'm on the /users/:id/posts pages:
     * I can click "Delete" to permanently delete a post I have posted.
         * So that when I realize I shouldn't have publicly shared something, I can easily remove it.
+
+## Liking posts
+_**As a logged in user, I want to be able to like other usesrs posts by clicking a Like button associated with the post on the post's page.**_
+
+* When I'm on the /users/:id/posts pages:
+    * I can click "Like".
+        * So that a user can be notified that I like their post.
+
+## Commenting on Posts
+_**As a logged in user, I want to be able to comment on a post by entering text and submitting it on a particular post**_
+
+* When I'm on the /users/:id/posts pages:
+    * I can click "Submit" to post a comment that I have made on to a user's post
+        * So that I can engage in a discussion about the particular post.
