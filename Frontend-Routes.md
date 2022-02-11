@@ -40,21 +40,34 @@ This page is a form for the logged in user to create a new post.
 
 This page displays a specific post. If that specific post belongs to the logged in user, there will be an edit post button and a delete post button. Logged in users can like and comment on this page. 
 
-* GET /posts/:postId 
-* POST /posts/:postId
+* GET /posts/:id
+* GET /posts/:id/edit 
+* POST /posts/:id
+* POST /posts/:id/delete
+
 
 ## /posts/:id/edit
 
 This page displays the form where a user can edit a post's details.
 
-* GET /posts/:postId/edit 
-* POST /posts/:postId/edit
+* GET /posts/:id/edit 
+* POST /posts/:id/edit
 
-## /posts/:id/delete
 
-This form is submitted by clicking the delete button on the post's page.
+## /posts/:id/comments
+A logged in user may add, change or delete a comment. Selecting the edit comment option will allow the owner of the comment to be directed to a form to edit the comment.
 
-* POST /posts/:id/delete
+* **POST**: /posts/:id/comments    
+   * _(New comment)_
+
+* **GET**: /comments/:id           
+   * _(Edit comment form)_
+
+* **POST**: /comments/:id          
+   * _(Edit comment)_
+
+* **POST**: /comments/:id/delete   
+   * _(Delete comment)_
 
 
 ## _**BONUS**_
