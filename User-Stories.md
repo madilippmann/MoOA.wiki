@@ -24,18 +24,17 @@
          * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Demo User / Public
-* As an unregistered and unauthorized user, I would like an easy-to-find demo user button on both the /signup and /login pages that allows me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the /signup or /login pages:
+**As an unregistered and unauthorized user, I would like an easy-to-find demo user button on both the /signup and /login pages that allows me to visit the site as a guest without signing up or logging in.**
+* When I'm on either the /signup or /login pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to create credentials.     
-* As an unregistered and unauthorized user, I would like to be able to access posts, profiles, and the feed without being able to sign in, but will not have the functionality to add comments or like a post.
-   
+        * So that I can test the site's features and functionalities of posting, commenting, and liking without needing to create credentials.     
+
 
 ## Log Out
-* As a logged in user, I want to log out via an easy to find log out button on the side bar.
-    * While on any page of the site:
-        * I can log out of my account and be redirected to a page displaying recent posts.
-            * So that I can easily log out to keep my information secure.
+**As a logged in user, I want to log out via an easy to find log out button on the side bar.**
+* While on any page of the site:
+    * I can log out of my account and be redirected to a page displaying recent posts.
+        * So that I can easily log out to keep my information secure.
 
 ## Posts
 Create posts
