@@ -57,7 +57,7 @@ This form is submitted by clicking the delete button on the post's page.
 * POST /posts/:id/delete
 
 
-##_**BONUS**_
+## _**BONUS**_
 
 
 ## /:username/edit
