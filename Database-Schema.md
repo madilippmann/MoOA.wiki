@@ -4,9 +4,9 @@
 |----------------	|--------------	|-----------------------	|
 | id             	| integer      	| not null, primary key 	|
 | username       	| varchar(50)  	| not null, unique      	|
-| hashedPassword 	| varchar(50)  	| not null              	|
-| firstName      	| varchar(50)  	|                       	|
-| lastName       	| varchar(50)  	|                       	|
+| hashedPassword 	| binary string | not null              	|
+| firstName      	| varchar(50)  	| not null                      	|
+| lastName       	| varchar(50)  	| not null                      	|
 | email          	| varchar(255) 	| not null, unique      	|
 | created_at     	| datetime     	| not null              	|
 | updated_at     	| datetime     	| not null              	|
