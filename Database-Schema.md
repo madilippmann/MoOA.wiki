@@ -19,7 +19,7 @@
 | id          	| integer      	| not null, primary key 	|
 | user_id     	| integer      	| not null, foreign key 	|
 | path     	| varchar(255)  | not null          	        |
-| title       	| varchar(150) 	| not null              	|
+| title       	| varchar(255) 	| not null              	|
 | description 	| text         	|                       	|
 | created_at  	| datetime     	| not null              	|
 | updated_at  	| datetime     	| not null              	|
